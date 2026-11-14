@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pillowchair.github.io/biche-club/sitemap.xml
